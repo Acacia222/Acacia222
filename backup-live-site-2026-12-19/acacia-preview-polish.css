@@ -1,0 +1,50 @@
+/* Preview only: consistent natural photography, accessible social icons. */
+:root{--photo-paper:#e9eee6}
+.preview-note{background:#ecf2e6;color:#203629;text-align:center;font-size:13px;padding:9px 15px}.preview-note a{text-decoration:underline;text-underline-offset:3px}
+main img:not(.logo img){filter:brightness(1.065) saturate(1.075) contrast(1.015)}
+main img[src*="d47f79_24e57726c15840f4a43c7a78ea26aaa2"]{filter:brightness(1.19) saturate(1.12) contrast(1.025)}
+.hero-media img{filter:none!important}
+main .subhero-photo{width:100%;aspect-ratio:3/2!important;background:var(--photo-paper);display:block;overflow:hidden}
+main .subhero-photo img,main .subhero-photo .photo-open img{width:100%!important;height:100%!important;max-height:none!important;object-fit:contain!important;object-position:center!important;aspect-ratio:auto!important}
+main .subhero-photo .photo-open{width:100%;height:100%}
+main .project-list{align-items:stretch}
+main .project-card{height:100%;display:flex;flex-direction:column}
+main .project-card img,main .photo-grid img,main .built-gallery img,main .wip-event-gallery img,main .case-gallery img,main .experience>.home-work-img,main .experience-card img,main .story-card img{width:100%!important;height:auto!important;aspect-ratio:4/3!important;max-height:none!important;object-fit:contain!important;object-position:center!important;background:var(--photo-paper);display:block}
+main .photo-grid figure{display:flex;flex-direction:column;min-width:0}
+main .photo-grid figure .photo-open,main .case-gallery figure .photo-open{display:block;aspect-ratio:4/3;overflow:hidden;background:var(--photo-paper)}
+main .photo-grid figure .photo-open img,main .case-gallery figure .photo-open img{height:100%!important;aspect-ratio:auto!important}
+main .experience-card,main .story-card{display:flex;flex-direction:column;height:100%}
+main .experience-card a,main .story-card a{height:100%;display:flex;flex-direction:column}
+main .experience-card .link,main .story-card .link{margin-top:auto}
+main .work-grid{align-items:stretch}
+main .work-grid .work-media,.work-grid .work-media{aspect-ratio:4/3!important}
+main .work-grid .work-card{align-self:stretch}
+main .photo-dialog img{filter:none;max-height:77vh;max-width:90vw;object-fit:contain}
+.social-icons{display:flex!important;flex-direction:row!important;align-items:center!important;flex-wrap:wrap;gap:10px!important;margin:12px 0!important}
+.social-icons a{display:inline-grid!important;place-items:center;width:44px;height:44px;border:1px solid #9fb29b;border-radius:50%;color:#243f31;background:transparent;padding:0!important;text-decoration:none!important;transition:background .18s,color .18s}
+.social-icons a:hover,.social-icons a:focus-visible{background:#243f31;color:white}
+.social-icons svg{display:block;width:20px;height:20px;fill:currentColor;flex:none}
+@media(max-width:760px){main .subhero-photo{aspect-ratio:3/2!important}.social-icons{gap:9px!important}main .built-gallery img:last-child{aspect-ratio:4/3!important}}
+@media(prefers-reduced-motion:reduce){.social-icons a{transition:none}}
+
+/* Visual review: give portrait lead photos their own natural shape; use safe focal points on editorial cards. */
+main img[src*="d47f79_24e57726c15840f4a43c7a78ea26aaa2"]{filter:brightness(1.19) saturate(1.12) contrast(1.025)!important}
+main .subhero-photo{aspect-ratio:auto!important;background:transparent!important;width:fit-content!important;max-width:100%;justify-self:center;align-self:center;overflow:visible}
+main .subhero-photo img,main .subhero-photo .photo-open img{width:auto!important;max-width:100%;height:auto!important;max-height:520px!important;aspect-ratio:auto!important;object-fit:contain!important;border-radius:6px;margin-inline:auto;display:block}
+main .subhero-photo .photo-open{height:auto!important;width:auto!important}
+main .project-card img.case-preview,main .story-card img[src*="10d3ec096995457c87253ba11eda1f1a"]{object-fit:cover!important;object-position:center 42%!important}
+main .project-card img.case-preview[src*="00caa5a69c8b499bb696793365495909"]{object-fit:cover!important;object-position:center 55%!important}
+main .photo-grid img{background:transparent!important}
+@media(max-width:760px){main .subhero-photo{width:100%!important;aspect-ratio:auto!important}.subhero-photo img,main .subhero-photo .photo-open img{width:auto!important;max-height:400px!important;margin:auto}}
+
+/* C.4: calm two-route presentation and portrait-friendly wellbeing photography */
+.two-routes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;text-align:left;margin:26px 0 0}
+.two-routes>div{padding:24px;border:1px solid #abbda4;background:#f5f7ee;color:#243f31;border-radius:4px}
+.two-routes h3{font-size:clamp(1.25rem,2vw,1.55rem);line-height:1.2;margin:0 0 12px}
+.two-routes p{font-size:1rem;margin:0 0 12px;line-height:1.55}
+.two-routes a{color:#24442d;text-decoration:underline;text-underline-offset:4px;font-weight:600}
+.wellbeing-feature img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;margin-bottom:22px;border-radius:4px}
+.sisters-photo{margin:20px 0 24px;max-width:340px}
+.sisters-photo img{display:block;width:100%;height:auto;border-radius:4px;object-fit:contain}
+.commercial-footer{font-size:.9em}
+@media(max-width:700px){.two-routes{grid-template-columns:1fr;gap:12px}.two-routes>div{padding:20px}.sisters-photo{max-width:270px}}
